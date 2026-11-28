@@ -5,6 +5,10 @@
 
 当前版本：**1.14.514-0721.67**（versionCode `114514`）
 
+## 下载
+
+安装包在 [Releases](https://github.com/lizihan114514/cheap-player/releases/latest) 页面，直接下载 `cheap-player-v1.14.514.apk` 安装即可。
+
 ## 功能
 
 - **东方曲库**：红魔乡 17 首、永夜抄 21 首、二创 28 首，共 71 首，全部内置离线可听

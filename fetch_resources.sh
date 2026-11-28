@@ -3,7 +3,7 @@
 set -e
 cd "$(dirname "$0")"
 
-URL="${1:-https://github.com/USERNAME/REPO/releases/latest/download/resources.zip}"
+URL="${1:-https://github.com/lizihan114514/cheap-player/releases/latest/download/resources.zip}"
 
 if [ -d assets/audio ] && [ -d assets/video ]; then
   echo "资源已存在，跳过。"
