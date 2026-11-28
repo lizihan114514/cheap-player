@@ -1,0 +1,867 @@
+{
+ "ナイト・オブ・ナイツ": [
+  {
+   "id": 562675972,
+   "name": "ナイト・オブ・ナイツ",
+   "artist": "ビートまりお",
+   "album": "オールナイト・オブ・ナイツ",
+   "dur": 190498
+  },
+  {
+   "id": 29164551,
+   "name": "ナイト・オブ・ナイツ",
+   "artist": "ビートまりお",
+   "album": "東方インストライク",
+   "dur": 191500
+  },
+  {
+   "id": 1414054591,
+   "name": "ナイト・オブ・ナイツ (USAO Remix)",
+   "artist": "ビートまりお, USAO",
+   "album": "オールナイト・オブ・ナイツ ルナティック",
+   "dur": 205966
+  },
+  {
+   "id": 562675983,
+   "name": "ナイト・オブ・ナイツ",
+   "artist": "t+pazolite, ビートまりお",
+   "album": "オールナイト・オブ・ナイツ",
+   "dur": 198000
+  },
+  {
+   "id": 2697932374,
+   "name": "超ナイト・オブ・ナイツ",
+   "artist": "ビートまりお, まろん",
+   "album": "オールナイト・オブ・ナイツ プロジェクト",
+   "dur": 130000
+  },
+  {
+   "id": 562675978,
+   "name": "ナイト・オブ・ナイツ",
+   "artist": "ビートまりお, Feline Groove Label, Cranky",
+   "album": "オールナイト・オブ・ナイツ",
+   "dur": 232000
+  }
+ ],
+ "カゲロウ": [
+  {
+   "id": 650182,
+   "name": "カゲロウ (2026 Remastering)",
+   "artist": "荘野ジュリ",
+   "album": "36度5分＋4",
+   "dur": 296533
+  },
+  {
+   "id": 27746534,
+   "name": "カゲロウ",
+   "artist": "Stack",
+   "album": "NO SIGNAL",
+   "dur": 312000
+  },
+  {
+   "id": 794267,
+   "name": "カゲロウ",
+   "artist": "ONE OK ROCK",
+   "album": "ゼイタクビョウ",
+   "dur": 248000
+  },
+  {
+   "id": 1946819309,
+   "name": "カゲロウデイズ",
+   "artist": "Leo/need, 初音ミク, じん",
+   "album": "Leo/need SEKAI ALBUM vol.1",
+   "dur": 231797
+  },
+  {
+   "id": 40915582,
+   "name": "カゲロウ",
+   "artist": "Stack",
+   "album": "Akatsuki Records THE BEST",
+   "dur": 313853
+  },
+  {
+   "id": 463001031,
+   "name": "カゲロウ",
+   "artist": "ЯeaL",
+   "album": "カゲロウ",
+   "dur": 242253
+  }
+ ],
+ "色は匂へど 散りぬるを": [
+  {
+   "id": 869450,
+   "name": "色は匂へど 散りぬるを (Full Version)",
+   "artist": "Senya",
+   "album": "色は匂へど 散りぬるを",
+   "dur": 221120
+  },
+  {
+   "id": 1444168632,
+   "name": "色は匂へど散りぬるを (幻想万華鏡 春雪異変の章 OP主題歌)",
+   "artist": "幽閉サテライト",
+   "album": "SPアルバム1st「色は匂へど散りぬるを」 (幻想万華鏡 春雪異変の章OP主題歌「色は匂へど散りぬるを」、EDテーマ「Opposite World」収録)",
+   "dur": 216573
+  },
+  {
+   "id": 29126914,
+   "name": "色は匂へど散りぬるを",
+   "artist": "Yonder Voice, 瑶山百霊",
+   "album": "蜃景2",
+   "dur": 221000
+  },
+  {
+   "id": 458013633,
+   "name": "色は匂へど散りぬるを (Vocal version)",
+   "artist": "Senya",
+   "album": "第1幕 協奏曲「色は匂へど散りぬるを」 SIDE A",
+   "dur": 219013
+  },
+  {
+   "id": 869457,
+   "name": "零れ桜",
+   "artist": "Senya",
+   "album": "色は匂へど 散りぬるを",
+   "dur": 311573
+  },
+  {
+   "id": 22780408,
+   "name": "色は匂へど散りぬるを (OPver.1.2)",
+   "artist": "幽閉サテライト",
+   "album": "幻想万華鏡～春雪異変の章～ (オリジナル・サウンドトラック)",
+   "dur": 97386
+  }
+ ],
+ "Help me, ERINNNNNN!!": [
+  {
+   "id": 2151848949,
+   "name": "Help me, ERINNNNNN!!",
+   "artist": "ビートまりお",
+   "album": "Help me, ERINNNNNN!! (～たすけてえーりん!!～)",
+   "dur": 313441
+  },
+  {
+   "id": 2151848935,
+   "name": "Help me, ERINNNNNN!!",
+   "artist": "COOL&CREATE, 初音ミク",
+   "album": "Help me, ERINNNNNN!! (～たすけてえーりん!!～)",
+   "dur": 310980
+  },
+  {
+   "id": 1338140759,
+   "name": "Help me, ERINNNNNN!! 森羅万象ver.",
+   "artist": "森羅万象, あやぽんず*, あよ",
+   "album": "Help me, ERINNNNNN!! LOVE (ﾟ∀ﾟ)o彡゜",
+   "dur": 280986
+  },
+  {
+   "id": 1338140749,
+   "name": "Help me, ERINNNNNN!!（ARMにぎにぎREMIX）o彡ﾟ",
+   "artist": "IOSYS, ARM, ビートまりお",
+   "album": "Help me, ERINNNNNN!! LOVE (ﾟ∀ﾟ)o彡゜",
+   "dur": 231960
+  },
+  {
+   "id": 1458770136,
+   "name": "Help me, ERINNNNNN!! (#幻想郷ホロイズムver.)",
+   "artist": "宝鐘マリン, 兎田ぺこら、, さくらみこ, 紫咲シオン, 白上フブキ, 潤羽るしあ, 夏色まつり, 湊あくあ, 白銀ノエル, 不知火フレア",
+   "album": "#幻想郷ホロイズム",
+   "dur": 344000
+  },
+  {
+   "id": 706016,
+   "name": "Help me, ERINNNNNN!!",
+   "artist": "ビートまりお",
+   "album": "Flowering ERINNNNNN!! (COOL&CREATE東方ライブコレクション)",
+   "dur": 282924
+  }
+ ],
+ "三妖精SAY YA!!!": [
+  {
+   "id": 1365872552,
+   "name": "三妖精SAY YA!!!",
+   "artist": "あやぽんず*, あよ",
+   "album": "エイセイパレード",
+   "dur": 254902
+  },
+  {
+   "id": 2641784936,
+   "name": "三妖精SAY YA!!!",
+   "artist": "森羅万象, ちょこふぁん",
+   "album": "東方言えるかな",
+   "dur": 254253
+  },
+  {
+   "id": 3332340276,
+   "name": "三妖精SAY YA!!!(cover)",
+   "artist": "掉脑人, 优琦yuki",
+   "album": "三妖精SAY YA!!!",
+   "dur": 256108
+  },
+  {
+   "id": 2102011649,
+   "name": "三妖精SAY YA!!!",
+   "artist": "あやぽんず*, あよ",
+   "album": "ぽっぷ",
+   "dur": 256144
+  },
+  {
+   "id": 2160676977,
+   "name": "三妖精SAY YA!!!(Covered from 森羅万象)",
+   "artist": "すばる, cheluce, Nachi",
+   "album": "ちょこライジング",
+   "dur": 248000
+  },
+  {
+   "id": 1338140760,
+   "name": "Help me, ERINNNNNN!!",
+   "artist": "COOL&CREATE, ビートまりお",
+   "album": "Help me, ERINNNNNN!! LOVE (ﾟ∀ﾟ)o彡゜",
+   "dur": 283826
+  }
+ ],
+ "チルノのパーフェクトさんすう教室": [
+  {
+   "id": 751472,
+   "name": "チルノのパーフェクトさんすう教室",
+   "artist": "miko",
+   "album": "東方氷雪歌集",
+   "dur": 278635
+  },
+  {
+   "id": 520464821,
+   "name": "チルノのパーフェクトさんすう教室 (⑨周年バージョン)",
+   "artist": "IOSYS, 幽閉サテライト, 豚乙女, COOL&CREATE, TaNaBaTa, Alternative ending, A-One",
+   "album": "東方氷雪大感謝",
+   "dur": 276700
+  },
+  {
+   "id": 2038887140,
+   "name": "チルノのパーフェクトさんすう教室",
+   "artist": "miko",
+   "album": "miko BEST Toho of IOSYS",
+   "dur": 277923
+  },
+  {
+   "id": 749768,
+   "name": "チルノのパーフェクトさんすう教室(东方氷雪歌集 収録)",
+   "artist": "ARM, miko",
+   "album": "Grimoire of IOSYS – 東方BEST ALBUM vol.1",
+   "dur": 277360
+  },
+  {
+   "id": 1843987170,
+   "name": "チルノのパーフェクトさんすう教室",
+   "artist": "miko",
+   "album": "DanceDanceRevolution A Original Soundtrack",
+   "dur": 128226
+  },
+  {
+   "id": 26334454,
+   "name": "チルノのパーフェクトさんすう教室 (PUNK COVER)",
+   "artist": "Chiyoko",
+   "album": "PUNK IT!TOUHOU! (IOSYS HITS PUNK COVERS)",
+   "dur": 222000
+  }
+ ],
+ "メイドノココロハ アヤツリドール": [
+  {
+   "id": 1306507269,
+   "name": "メイドノココロハ アヤツリドール",
+   "artist": "あよ",
+   "album": "ネタミニティ",
+   "dur": 198718
+  },
+  {
+   "id": 2102011632,
+   "name": "メイドノココロハ アヤツリドール",
+   "artist": "あやぽんず*",
+   "album": "第10回博麗神社秋季例大祭会場限定おまけCD",
+   "dur": 197920
+  },
+  {
+   "id": 2102011648,
+   "name": "メイドノココロハ アヤツリドール",
+   "artist": "あよ",
+   "album": "ぽっぷ",
+   "dur": 197490
+  },
+  {
+   "id": 2047048070,
+   "name": "メイドノココロハ アヤツリドール (MK Remix)",
+   "artist": "あよ",
+   "album": "リカレイド",
+   "dur": 231349
+  },
+  {
+   "id": 2706868555,
+   "name": "メイドノココロハ アヤツリドール",
+   "artist": "漪鲤",
+   "album": "メイドノココロハ アヤツリドール",
+   "dur": 195776
+  },
+  {
+   "id": 2113634758,
+   "name": "メイドノココロハ アヤツリドール",
+   "artist": "森川破音",
+   "album": "一点点翻唱",
+   "dur": 198356
+  }
+ ],
+ "チルノのパーフェクトさんすう学園": [
+  {
+   "id": 2697932176,
+   "name": "チルノのパーフェクトさんすう学園",
+   "artist": "初音ミク, 鏡音リン, 鏡音レン, 巡音ルカ, MEIKO, KAITO",
+   "album": "とうほう☆みくれいむ",
+   "dur": 227450
+  },
+  {
+   "id": 2698278768,
+   "name": "チルノのパーフェクトさんすう学園",
+   "artist": "ビートまりお",
+   "album": "チルノのパーフェクトさんすう学園",
+   "dur": 223125
+  },
+  {
+   "id": 2698281482,
+   "name": "チルノのパーフェクトさんすう学園 (Inst ver.)",
+   "artist": "COOL&CREATE",
+   "album": "チルノのパーフェクトさんすう学園",
+   "dur": 223125
+  },
+  {
+   "id": 2698281481,
+   "name": "チルノのパーフェクトさんすう学園 (Game size)",
+   "artist": "ビートまりお",
+   "album": "チルノのパーフェクトさんすう学園",
+   "dur": 128500
+  },
+  {
+   "id": 2698278768,
+   "name": "チルノのパーフェクトさんすう学園",
+   "artist": "ビートまりお",
+   "album": "チルノのパーフェクトさんすう学園",
+   "dur": 223125
+  },
+  {
+   "id": 2697932176,
+   "name": "チルノのパーフェクトさんすう学園",
+   "artist": "初音ミク, 鏡音リン, 鏡音レン, 巡音ルカ, MEIKO, KAITO",
+   "album": "とうほう☆みくれいむ",
+   "dur": 227450
+  }
+ ],
+ "タイムパラドックス": [
+  {
+   "id": 1365873163,
+   "name": "タイムパラドックス",
+   "artist": "あよ, 森羅万象",
+   "album": "エイセイパレード",
+   "dur": 270048
+  },
+  {
+   "id": 2685882285,
+   "name": "タイムパラドックス",
+   "artist": "森羅万象",
+   "album": "森羅万象 東方BEST あよセレクション",
+   "dur": 270121
+  },
+  {
+   "id": 2126532616,
+   "name": "タイムパラドックス",
+   "artist": "Vaundy",
+   "album": "タイムパラドックス",
+   "dur": 226626
+  },
+  {
+   "id": 2108298979,
+   "name": "タイムパラドックス",
+   "artist": "Vaundy",
+   "album": "タイムパラドックス",
+   "dur": 226626
+  },
+  {
+   "id": 2126534085,
+   "name": "ココロありがとう",
+   "artist": "Vaundy",
+   "album": "タイムパラドックス",
+   "dur": 288925
+  },
+  {
+   "id": 28556244,
+   "name": "タイムパラドックス",
+   "artist": "流派未階堂, 幻楽工房",
+   "album": "境界カレイドスコープ",
+   "dur": 249040
+  }
+ ],
+ "花月夜": [
+  {
+   "id": 28928723,
+   "name": "花月夜",
+   "artist": "Yonder Voice",
+   "album": "花月夜",
+   "dur": 259154
+  },
+  {
+   "id": 2124320302,
+   "name": "花月夜",
+   "artist": "Yonder Voice",
+   "album": "花月夜",
+   "dur": 259154
+  },
+  {
+   "id": 3391696817,
+   "name": "春江花月夜",
+   "artist": "林知微",
+   "album": "春江花月夜",
+   "dur": 203351
+  },
+  {
+   "id": 396351,
+   "name": "春江花月夜",
+   "artist": "中央民族乐团",
+   "album": "古筝传奇",
+   "dur": 513044
+  },
+  {
+   "id": 1856571359,
+   "name": "花月夜",
+   "artist": "蓝云木",
+   "album": "一蓑烟雨任平生",
+   "dur": 331695
+  },
+  {
+   "id": 1483622754,
+   "name": "春江花月夜",
+   "artist": "燕池",
+   "album": "春江花月夜",
+   "dur": 344615
+  }
+ ],
+ "孤独月": [],
+ "泡沫、哀のまほろば": [],
+ "華鳥風月": [],
+ "fairy stage": [],
+ "東方言えるかな": [
+  {
+   "id": 2641786744,
+   "name": "東方言えるかな",
+   "artist": "森羅万象, ちょこふぁん",
+   "album": "東方言えるかな"
+  },
+  {
+   "id": 2641784936,
+   "name": "三妖精SAY YA!!!",
+   "artist": "森羅万象, ちょこふぁん",
+   "album": "東方言えるかな"
+  },
+  {
+   "id": 2644221959,
+   "name": "東方言えるかな　あやぽんず＊ソロver",
+   "artist": "あやぽんず*",
+   "album": "第十一回博麗神社秋季例大祭森羅万象×ちょこふぁんおまけCD"
+  },
+  {
+   "id": 3383659395,
+   "name": "東方言えるかな2025",
+   "artist": "あやぽんず*, あよ, すばる",
+   "album": "↓最凶最悪シスターズ↓"
+  },
+  {
+   "id": 2641786743,
+   "name": "ラブコール着信中",
+   "artist": "森羅万象, ちょこふぁん",
+   "album": "東方言えるかな"
+  },
+  {
+   "id": 2641784939,
+   "name": "LUCKY CAT",
+   "artist": "森羅万象, ちょこふぁん",
+   "album": "東方言えるかな"
+  }
+ ],
+ "世界は可愛く出来ている": [
+  {
+   "id": 2075565711,
+   "name": "世界は可愛く出来ている",
+   "artist": "上海アリス幻樂団",
+   "album": "東方獣王園 〜 Unfinished Dream of All Living Ghost. サウンドトラック"
+  },
+  {
+   "id": 2052434382,
+   "name": "世界は可愛く出来ている",
+   "artist": "上海アリス幻樂団",
+   "album": "東方獣王園～Unfinished Dream of All Living Ghost. 体験版"
+  },
+  {
+   "id": 2687539525,
+   "name": "世界は可愛く出来ている（国风版）",
+   "artist": "绫兰夏梦",
+   "album": "灵梦の国风特辑"
+  },
+  {
+   "id": 2666553821,
+   "name": "世界は可愛く出来ている",
+   "artist": "木月徹",
+   "album": "车万新音"
+  },
+  {
+   "id": 2122271859,
+   "name": "Supremacy Egoism",
+   "artist": "愛原圭織",
+   "album": "7次元ヴェルサス"
+  },
+  {
+   "id": 3319031265,
+   "name": "世界は可愛く出来ている",
+   "artist": "PHOENIX Project",
+   "album": "ReiGen-黎幻-"
+  }
+ ],
+ "神々が恋した幻想郷": [
+  {
+   "id": 22636640,
+   "name": "神々が恋した幻想郷",
+   "artist": "上海アリス幻樂団",
+   "album": "東方風神録 〜 Mountain of Faith. サウンドトラック"
+  },
+  {
+   "id": 869450,
+   "name": "色は匂へど 散りぬるを (Full Version)",
+   "artist": "Senya",
+   "album": "色は匂へど 散りぬるを"
+  },
+  {
+   "id": 526464652,
+   "name": "神々が恋した幻想郷",
+   "artist": "交響アクティブNEETs",
+   "album": "東方フィルハーモニー交響楽団7 風 第二幕"
+  },
+  {
+   "id": 458013633,
+   "name": "色は匂へど散りぬるを (Vocal version)",
+   "artist": "Senya",
+   "album": "第1幕 協奏曲「色は匂へど散りぬるを」 SIDE A"
+  },
+  {
+   "id": 28547521,
+   "name": "色は匂へど散りぬるを (幻想万華鏡 春雪異変の章 OP主題歌)",
+   "artist": "Senya",
+   "album": "さぁ、こごう。 (幻想万華鏡OP主題歌「色は匂へど散りぬるを」「月に叢雲華に風」「華鳥風月」収録)"
+  },
+  {
+   "id": 41554345,
+   "name": "神々が恋した幻想郷",
+   "artist": "天外冬黄",
+   "album": "REBIRTH Revisited"
+  }
+ ],
+ "砕月": [
+  {
+   "id": 22765993,
+   "name": "砕月",
+   "artist": "黄昏フロンティア, 上海アリス幻樂団",
+   "album": "幻想曲抜萃 (東方萃夢想 ORIGINAL SOUND TRACK)"
+  },
+  {
+   "id": 34613812,
+   "name": "砕月",
+   "artist": "Pizuya's Cell",
+   "album": "飛天少女ノ窓際"
+  },
+  {
+   "id": 28928723,
+   "name": "花月夜",
+   "artist": "Yonder Voice",
+   "album": "花月夜"
+  },
+  {
+   "id": 852438,
+   "name": "砕月",
+   "artist": "TUMENECO",
+   "album": "Ciel"
+  },
+  {
+   "id": 1988831810,
+   "name": "碎月",
+   "artist": "yy想唱歌",
+   "album": "碎月"
+  },
+  {
+   "id": 22765925,
+   "name": "砕月",
+   "artist": "黄昏フロンティア, 上海アリス幻樂団",
+   "album": "全人類ノ天楽録 (東方緋想天 ORIGINAL SOUND TRACK)"
+  }
+ ],
+ "Zillion Lights": [
+  {
+   "id": 833011,
+   "name": "Zillion Lights",
+   "artist": "めらみぽっぷ",
+   "album": "Poptrick"
+  },
+  {
+   "id": 3325276436,
+   "name": "Zillion Lights",
+   "artist": "这就是天幻呀",
+   "album": "幻酱的作品集（4）"
+  },
+  {
+   "id": 2751288157,
+   "name": "Zillion Lights",
+   "artist": "石井悠輝",
+   "album": "POPS, Vol. 692 -Instrumental BGM- by Audiostock"
+  },
+  {
+   "id": 1392161286,
+   "name": "Zillion Lights",
+   "artist": "Djuma Soundsystem, Raz Ohara",
+   "album": "17 Years Get Physical - The Past, the Present and the Future"
+  },
+  {
+   "id": 24976428,
+   "name": "Zillion Lights",
+   "artist": "Djuma Soundsystem vs. Raz Ohara",
+   "album": "GPM100"
+  },
+  {
+   "id": 515757082,
+   "name": "Zillion Lights",
+   "artist": "Djuma Soundsystem vs. Raz Ohara",
+   "album": "Deep in the Space"
+  }
+ ],
+ "Thank you for dears.": [
+  {
+   "id": 737955,
+   "name": "Thank you for dears.",
+   "artist": "GET IN THE RING",
+   "album": "AQ -永久-"
+  },
+  {
+   "id": 1810052208,
+   "name": "Thank You for Everything Dear",
+   "artist": "Vanny Vabiola",
+   "album": "Thank You for Everything Dear"
+  },
+  {
+   "id": 2008302554,
+   "name": "Thank You for Everything Dear",
+   "artist": "Rikki suara",
+   "album": "Thank You for Everything Dear"
+  },
+  {
+   "id": 3388599826,
+   "name": "Thank you for dears （ 东方project）",
+   "artist": "Thief69",
+   "album": "Thank you for dears （ 东方project）"
+  },
+  {
+   "id": 3436920355,
+   "name": "Thank You For Dears",
+   "artist": "云栖柒",
+   "album": "Thank You For Dears"
+  },
+  {
+   "id": 2748865113,
+   "name": "Thank you for dears. (原曲《感情の摩天楼～ Cosmic Mind》)",
+   "artist": "陈仪桐",
+   "album": "陈仪桐ACHe翻唱片段合集"
+  }
+ ],
+ "冷吟閑酔": [
+  {
+   "id": 22765922,
+   "name": "冷吟閑酔",
+   "artist": "黄昏フロンティア, 上海アリス幻樂団",
+   "album": "全人類ノ天楽録 (東方緋想天 ORIGINAL SOUND TRACK)"
+  },
+  {
+   "id": 651648,
+   "name": "诗をひとつまみ(东方绯想天より“冷吟闲酔”)",
+   "artist": "ししまいブラザーズ",
+   "album": "大楽符"
+  },
+  {
+   "id": 3448843941,
+   "name": "冷吟闲醉（红石音乐）",
+   "artist": "Bamboo丶Gamom",
+   "album": "红石音乐 - 东方同人"
+  },
+  {
+   "id": 1840223978,
+   "name": "冷吟闲醉",
+   "artist": "YUMEYOU",
+   "album": "绯想天"
+  },
+  {
+   "id": 651675,
+   "name": "詩をひとつまみ",
+   "artist": "ししまいブラザーズ",
+   "album": "小楽符"
+  },
+  {
+   "id": 2753163776,
+   "name": "冷吟閑酔 / あきやまうに",
+   "artist": "Stalyer",
+   "album": "東方Project ~ 红石音乐合集 - 1"
+  }
+ ],
+ "魔理沙は大変なものを盗んでいきました": [
+  {
+   "id": 752043,
+   "name": "魔理沙は大変なものを盗んでいきました",
+   "artist": "ARM, miko",
+   "album": "東方乙女囃子"
+  },
+  {
+   "id": 749724,
+   "name": "魔理沙は大変なものを盗んでいきました(东方乙女囃子 収録)",
+   "artist": "IOSYS",
+   "album": "Grimoire of IOSYS – 東方BEST ALBUM vol.1"
+  },
+  {
+   "id": 751706,
+   "name": "魔理沙は大変なものを盗んでいきました (Detroit Marisa City)",
+   "artist": "IOSYS",
+   "album": "ごっすんリミックス アイン"
+  },
+  {
+   "id": 751647,
+   "name": "魔理沙は大変なものを盗んでいきました (Black Miko Miko Meets Gabba)",
+   "artist": "DJ TECHNORCH",
+   "album": "ごっすんリミックス ツバイン"
+  },
+  {
+   "id": 1441160740,
+   "name": "魔理沙は大変なものを盗んでいきました (森羅万象Ver)",
+   "artist": "あやぽんず*",
+   "album": "東方歌ってみた (配信Ver)"
+  },
+  {
+   "id": 2038887134,
+   "name": "魔理沙は大変なものを盗んでいきました",
+   "artist": "miko",
+   "album": "miko BEST Toho of IOSYS"
+  }
+ ],
+ "フラワリングナイト": [
+  {
+   "id": 510177,
+   "name": "フラワリングナイト",
+   "artist": "上海アリス幻樂団",
+   "album": "東方花映塚 ～ Phantasmagoria of Flower View. サウンドトラック"
+  },
+  {
+   "id": 29164551,
+   "name": "ナイト・オブ・ナイツ",
+   "artist": "ビートまりお",
+   "album": "東方インストライク"
+  },
+  {
+   "id": 22765910,
+   "name": "フラワリングナイト",
+   "artist": "黄昏フロンティア, 上海アリス幻樂団",
+   "album": "全人類ノ天楽録 (東方緋想天 ORIGINAL SOUND TRACK)"
+  },
+  {
+   "id": 1306507269,
+   "name": "メイドノココロハ アヤツリドール",
+   "artist": "あよ",
+   "album": "ネタミニティ"
+  },
+  {
+   "id": 40915588,
+   "name": "Q",
+   "artist": "Romonosov?",
+   "album": "LiFESICK"
+  },
+  {
+   "id": 812980,
+   "name": "フラワリングナイト",
+   "artist": "らっぷびと",
+   "album": "東方流星少女 ~Little Shooting Star~"
+  }
+ ],
+ "物凄い狂っとるフランちゃんが物凄いうた": [
+  {
+   "id": 26454907,
+   "name": "物凄い狂っとるフランちゃんが物凄いうた",
+   "artist": "ななひら",
+   "album": "物凄いベスト"
+  },
+  {
+   "id": 22808881,
+   "name": "物凄い狂っとるフランちゃんが物凄いうた",
+   "artist": "Halozy",
+   "album": "Ultimate Synthesis"
+  },
+  {
+   "id": 26454914,
+   "name": "物凄い狂っとるフランちゃんが物凄いうた (Instrumental)",
+   "artist": "Sumijun",
+   "album": "物凄いベスト"
+  },
+  {
+   "id": 399342604,
+   "name": "物凄い狂っとるフランちゃんが物凄いうた [NOFX]",
+   "artist": "V.A.",
+   "album": "SOUND VOLTEX III GRAVITY WARS GST"
+  },
+  {
+   "id": 1414011481,
+   "name": "物凄い狂っとるフランちゃんが物凄いうた (Instrumental)",
+   "artist": "Halozy",
+   "album": "物凄いベスト スペシャルインストCD"
+  },
+  {
+   "id": 2723837443,
+   "name": "物凄い狂っとるフランちゃんが物凄いうた",
+   "artist": "这就是天幻呀",
+   "album": "幻酱的作品集（2）"
+  }
+ ],
+ "Bad Apple!!": [
+  {
+   "id": 687506,
+   "name": "Bad Apple!!",
+   "artist": "のみこ",
+   "album": "EXSERENS (A Selection of Alstroemeria Records)"
+  },
+  {
+   "id": 2702706005,
+   "name": "Bad Apple!! feat.SEKAI",
+   "artist": "25時、ナイトコードで。",
+   "album": "25時、ナイトコードで。 SEKAI ALBUM vol.3"
+  },
+  {
+   "id": 547764457,
+   "name": "Bad Apple!!",
+   "artist": "のみこ",
+   "album": "μοναξιά"
+  },
+  {
+   "id": 33599494,
+   "name": "Bad Apple",
+   "artist": "Lizz Robinett",
+   "album": "Bad Apple"
+  },
+  {
+   "id": 506951906,
+   "name": "小房间（翻自 上海アリス幻樂団）",
+   "artist": "芒厓",
+   "album": "……"
+  },
+  {
+   "id": 2652207049,
+   "name": "Bad Apple!!（八音盒）",
+   "artist": "Bio-Hazard",
+   "album": "Bio-Hazard的纸带八音盒（东方Project）"
+  }
+ ],
+ "東方緋想天": [],
+ "童祭": [],
+ "奏穹のラプソディア": []
+}

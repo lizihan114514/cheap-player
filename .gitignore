@@ -1,0 +1,18 @@
+# 构建产物
+build/
+*.apk
+*.unsigned.apk
+
+# 大体积媒体资源（通过 Release 资源包分发）
+assets/audio/
+assets/video/
+
+# 下载脚本的中间件
+*.m4s
+*.log
+__pycache__/
+*.pyc
+
+# 工作区残留
+ba_dl/
+pv3/

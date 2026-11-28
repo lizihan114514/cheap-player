@@ -1,0 +1,10 @@
+-source
+8
+-target
+8
+-bootclasspath
+/usr/lib/android-sdk/platforms/android-23/android.jar
+-d
+build/classes
+build/gen/com/yg/cheapplayer/R.java
+src/com/yg/player/MainActivity.java

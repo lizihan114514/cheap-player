@@ -1,0 +1,398 @@
+{
+ "local": [
+  {
+   "t": "Fire",
+   "a": "Gavin DeGraw",
+   "path": "/sdcard/Download/netease/cloudmusic/Dj/-x-fireworks-x- - Sigma (Haocore Mix) ~ 105秒の伝説 ~.mp3",
+   "score": 0.95,
+   "match": "-x-fireworks-x- - Sigma (Haocore Mix) ~ 105秒の伝説 ~.mp3"
+  },
+  {
+   "t": "恋ひ恋ふ縁",
+   "a": "KOTOKO",
+   "path": "/sdcard/Download/netease/cloudmusic/Dj/星-冰河 - 恋ひ恋ふ縁 - KOTOKO - 千恋＊万花.mp3",
+   "score": 0.95,
+   "match": "星-冰河 - 恋ひ恋ふ縁 - KOTOKO - 千恋＊万花.mp3"
+  },
+  {
+   "t": "May This Moment Last Forever",
+   "a": "Fontainebleau",
+   "path": "/sdcard/Download/netease/cloudmusic/Dj/GreyHorst - May This Moment Last Forever.mp3",
+   "score": 1.0,
+   "match": "GreyHorst - May This Moment Last Forever.mp3"
+  },
+  {
+   "t": "Coincidance (抖肩舞)",
+   "a": "Handsome Dancer",
+   "path": "/sdcard/Download/netease/cloudmusic/Dj/以你为名伴我入眠 - Handsome Dancer - Coincidance.mp3",
+   "score": 0.95,
+   "match": "以你为名伴我入眠 - Handsome Dancer - Coincidance.mp3"
+  },
+  {
+   "t": "国际歌",
+   "a": "中央乐团合唱队",
+   "path": "/sdcard/Download/netease/cloudmusic/Dj/YangtzeIslander - 国际歌 中央乐团合唱队.mp3",
+   "score": 0.95,
+   "match": "YangtzeIslander - 国际歌 中央乐团合唱队.mp3"
+  },
+  {
+   "t": "Интернационал",
+   "a": "Оркестр Государственного академического Большого театра СССР",
+   "path": "/sdcard/Download/netease/cloudmusic/Dj/aethni - Интернационал 国际歌（俄语.mp3",
+   "score": 0.95,
+   "match": "aethni - Интернационал 国际歌（俄语.mp3"
+  },
+  {
+   "t": "PLANET",
+   "a": "ラムジ",
+   "path": "/sdcard/Download/netease/cloudmusic/Dj/平泽唯_ - PLANET.mp3",
+   "score": 1.0,
+   "match": "平泽唯_ - PLANET.mp3"
+  },
+  {
+   "t": "あかねさす頃",
+   "a": "ずっと真夜中でいいのに。",
+   "path": "/sdcard/Music/あかねさす頃.wav",
+   "score": 1.0,
+   "match": "あかねさす頃.wav"
+  },
+  {
+   "t": "world.execute (me) ;",
+   "a": "Mili",
+   "path": "/sdcard/Download/netease/cloudmusic/Dj/Chong_重音 - world.execute (me) ;.mp3",
+   "score": 1.0,
+   "match": "Chong_重音 - world.execute (me) ;.mp3"
+  },
+  {
+   "t": "Xterfusion",
+   "a": "REDALiCE",
+   "path": "/sdcard/Download/netease/cloudmusic/Dj/Arcaea_Team - Xterfusion.mp3",
+   "score": 1.0,
+   "match": "Arcaea_Team - Xterfusion.mp3"
+  },
+  {
+   "t": "True Home, True World (2023 Rework)",
+   "a": "816ThreeNumbers",
+   "path": "/sdcard/Download/netease/cloudmusic/Dj/Kanisuko - ［Solivault］ True Home, True World (Rework) - 816ThreeNumbers.wav.mp3",
+   "score": 0.95,
+   "match": "Kanisuko - ［Solivault］ True Home, True World (Rework) - 816ThreeNumbers.wav.mp3"
+  },
+  {
+   "t": "Message",
+   "a": "くるぶっこちゃん",
+   "path": "/sdcard/Download/netease/cloudmusic/Dj/Destuer - くるぶっこちゃん - Message.mp3",
+   "score": 0.95,
+   "match": "Destuer - くるぶっこちゃん - Message.mp3"
+  },
+  {
+   "t": "Desultory Signals",
+   "a": "technoplanet",
+   "path": "/sdcard/Download/netease/cloudmusic/Dj/Destuer - technoplanet - Desultory Signals.mp3",
+   "score": 0.95,
+   "match": "Destuer - technoplanet - Desultory Signals.mp3"
+  },
+  {
+   "t": "Free Bird",
+   "a": "Lynyrd Skynyrd",
+   "path": "/sdcard/Download/netease/cloudmusic/Dj/Iriyarin - 《Free Bird》无损.mp3",
+   "score": 0.95,
+   "match": "Iriyarin - 《Free Bird》无损.mp3"
+  },
+  {
+   "t": "Exoplanetary Mirage",
+   "a": "かめりあ",
+   "path": "/sdcard/Download/netease/cloudmusic/Dj/Destuer - かめりあ - Exoplanetary Mirage.mp3",
+   "score": 0.95,
+   "match": "Destuer - かめりあ - Exoplanetary Mirage.mp3"
+  },
+  {
+   "t": "Entrance to the Chaos",
+   "a": "打打だいず",
+   "path": "/sdcard/Download/netease/cloudmusic/Dj/Destuer - 打打だいず vs. siromaru - Entrance to the Chaos.mp3",
+   "score": 0.95,
+   "match": "Destuer - 打打だいず vs. siromaru - Entrance to the Chaos.mp3"
+  },
+  {
+   "t": "雨爱",
+   "a": "圈圈菌",
+   "path": "/sdcard/Download/netease/cloudmusic/Dj/-H-2-S-O-4- - 雨爱(司凤版).mp3",
+   "score": 1.0,
+   "match": "-H-2-S-O-4- - 雨爱(司凤版).mp3"
+  },
+  {
+   "t": "About The Universe (2019 Remaster)",
+   "a": "SOTUI",
+   "path": "/sdcard/Download/netease/cloudmusic/Dj/Issic005 - About The Universe - SOTUI & Missionary.mp3",
+   "score": 0.95,
+   "match": "Issic005 - About The Universe - SOTUI & Missionary.mp3"
+  },
+  {
+   "t": "Don't say \"lazy\" [5人Ver.]",
+   "a": "放課後ティータイム",
+   "path": "/sdcard/Download/netease/cloudmusic/Dj/Hz-Devil - Don't say lazy ［5人Ver.］.mp3",
+   "score": 0.95,
+   "match": "Hz-Devil - Don't say lazy ［5人Ver.］.mp3"
+  },
+  {
+   "t": "クリティカルヒット",
+   "a": "森羅万象",
+   "path": "/sdcard/Download/netease/cloudmusic/Dj/轩墨衍纸 - クリティカルヒット--佐奈.mp3",
+   "score": 0.95,
+   "match": "轩墨衍纸 - クリティカルヒット--佐奈.mp3"
+  },
+  {
+   "t": "Cyaegha",
+   "a": "USAO",
+   "path": "/sdcard/Download/netease/cloudmusic/Dj/音丨HAT丶果芒大可爱 - Cyaegha.mp3",
+   "score": 1.0,
+   "match": "音丨HAT丶果芒大可爱 - Cyaegha.mp3"
+  },
+  {
+   "t": "#病みカワ",
+   "a": "森羅万象",
+   "path": "/sdcard/Download/netease/cloudmusic/Dj/-x-fireworks-x- - #病みカワ.mp3",
+   "score": 1.0,
+   "match": "-x-fireworks-x- - #病みカワ.mp3"
+  },
+  {
+   "t": "Rap God",
+   "a": "Eminem",
+   "path": "/sdcard/Download/netease/cloudmusic/Dj/DoubleY-T - Rap God.mp3",
+   "score": 1.0,
+   "match": "DoubleY-T - Rap God.mp3"
+  },
+  {
+   "t": "少女A (feat. 鏡音リン)",
+   "a": "椎名もた",
+   "path": "/sdcard/Download/netease/cloudmusic/Dj/弱柳扶花 - 【镜音铃】 少女A 【椎名もた】.mp3",
+   "score": 1.0,
+   "match": "弱柳扶花 - 【镜音铃】 少女A 【椎名もた】.mp3"
+  },
+  {
+   "t": "AIZO",
+   "a": "King Gnu",
+   "path": "/sdcard/Download/netease/cloudmusic/Dj/AngleHarry - AIZO.mp3",
+   "score": 1.0,
+   "match": "AngleHarry - AIZO.mp3"
+  },
+  {
+   "t": "将棋一番！",
+   "a": "ゆこぴ",
+   "path": "/sdcard/Download/netease/cloudmusic/Dj/桜木安凌 - 【歌愛ユキ】将棋一番！ ( BY ： ゆこぴ ).mp3",
+   "score": 1.0,
+   "match": "桜木安凌 - 【歌愛ユキ】将棋一番！ ( BY ： ゆこぴ ).mp3"
+  },
+  {
+   "t": "「特殊作戦『デカグラマトン』編」Theme 2",
+   "a": "GgggPuuur",
+   "path": "/sdcard/Download/netease/cloudmusic/Dj/爱丽丝咸震天 - 「特殊作戦『デカグラマトン』編」Theme 2.mp3",
+   "score": 1.0,
+   "match": "爱丽丝咸震天 - 「特殊作戦『デカグラマトン』編」Theme 2.mp3"
+  },
+  {
+   "t": "OperationD",
+   "a": "Nor",
+   "path": "/sdcard/Download/netease/cloudmusic/Dj/Kar98kurz - OperationD.mp3",
+   "score": 1.0,
+   "match": "Kar98kurz - OperationD.mp3"
+  },
+  {
+   "t": "unhappy",
+   "a": "s0rrow",
+   "path": "/sdcard/Download/netease/cloudmusic/Dj/恐龙MM12 - unhappy.mp3",
+   "score": 1.0,
+   "match": "恐龙MM12 - unhappy.mp3"
+  },
+  {
+   "t": "夢の降る日に",
+   "a": "seatrus",
+   "path": "/sdcard/Download/netease/cloudmusic/Dj/Issic005 - 夢の降る日に - seatrus.mp3",
+   "score": 0.95,
+   "match": "Issic005 - 夢の降る日に - seatrus.mp3"
+  },
+  {
+   "t": "おしんこ",
+   "a": "田中ユウスケ",
+   "path": "/sdcard/Download/netease/cloudmusic/Dj/憨_批 - おしんこ.mp3",
+   "score": 1.0,
+   "match": "憨_批 - おしんこ.mp3"
+  },
+  {
+   "t": "Der Schneid",
+   "a": "Ωμεγα",
+   "path": "/sdcard/Download/netease/cloudmusic/Dj/一个普通的账户_ - Der Schneid.mp3",
+   "score": 1.0,
+   "match": "一个普通的账户_ - Der Schneid.mp3"
+  },
+  {
+   "t": "The Best Of Me",
+   "a": "Dion Timmer",
+   "path": "/sdcard/Download/netease/cloudmusic/Music/Dion Timmer The Arcturians - The Best Of Me.ncm",
+   "score": 1.0,
+   "match": "Dion Timmer The Arcturians - The Best Of Me.ncm"
+  },
+  {
+   "t": "Oblivion: PHIN",
+   "a": "Daily天利",
+   "path": "/sdcard/Download/netease/cloudmusic/Music/TheFatRat Lola Blanc - Oblivion.ncm",
+   "score": 0.85,
+   "match": "TheFatRat Lola Blanc - Oblivion.ncm"
+  },
+  {
+   "t": "Brain Power",
+   "a": "NOMA",
+   "path": "/sdcard/Download/netease/cloudmusic/Dj/NO24131131 - Brain Power - NOMA.mp3",
+   "score": 0.95,
+   "match": "NO24131131 - Brain Power - NOMA.mp3"
+  },
+  {
+   "t": "Three Magic",
+   "a": "3L",
+   "path": "/sdcard/Download/netease/cloudmusic/Dj/Bland_Ketchup - Three Magic - 3L.mp3",
+   "score": 0.95,
+   "match": "Bland_Ketchup - Three Magic - 3L.mp3"
+  },
+  {
+   "t": "The Other Side Of Paradise",
+   "a": "Glass Animals",
+   "path": "/sdcard/Download/netease/cloudmusic/Dj/Wolke_iAB - The Other Side Of Paradise - How To Be A Human Being - Glass Animals.mp3",
+   "score": 0.95,
+   "match": "Wolke_iAB - The Other Side Of Paradise - How To Be A Human Being - Glass Animals.mp3"
+  },
+  {
+   "t": "FREELY TOMORROW",
+   "a": "Mitchie M",
+   "path": "/sdcard/Download/netease/cloudmusic/Dj/云韵1674 - FREELY TOMORROW -Mitchie M; 初音ミク.mp3",
+   "score": 0.95,
+   "match": "云韵1674 - FREELY TOMORROW -Mitchie M; 初音ミク.mp3"
+  },
+  {
+   "t": "夜に駆ける",
+   "a": "YOASOBI",
+   "path": "/sdcard/Download/netease/cloudmusic/Dj/Ymiyuuki - 夜に駆ける(向夜晚奔去).mp3",
+   "score": 1.0,
+   "match": "Ymiyuuki - 夜に駆ける(向夜晚奔去).mp3"
+  },
+  {
+   "t": "Drop It",
+   "a": "Asuka",
+   "path": "/sdcard/Download/netease/cloudmusic/Dj/Issic005 - Drop It - Asuka.mp3",
+   "score": 0.95,
+   "match": "Issic005 - Drop It - Asuka.mp3"
+  },
+  {
+   "t": "GOODRAGE",
+   "a": "EBIMAYO",
+   "path": "/sdcard/Download/netease/cloudmusic/Dj/时光热血热巧克力 - EBIMAYO - GOODRAGE (Extended).mp3",
+   "score": 0.95,
+   "match": "时光热血热巧克力 - EBIMAYO - GOODRAGE (Extended).mp3"
+  },
+  {
+   "t": "Trojan",
+   "a": "litmus*",
+   "path": "/sdcard/Download/netease/cloudmusic/Dj/MSC丶WangYe - litmus  - Trojan.mp3",
+   "score": 0.95,
+   "match": "MSC丶WangYe - litmus  - Trojan.mp3"
+  },
+  {
+   "t": "藍二乗",
+   "a": "ヨルシカ",
+   "path": "/sdcard/Download/netease/cloudmusic/Dj/风暴喉咙 - 藍二乗.mp3",
+   "score": 1.0,
+   "match": "风暴喉咙 - 藍二乗.mp3"
+  },
+  {
+   "t": "又三郎",
+   "a": "ヨルシカ",
+   "path": "/sdcard/Download/netease/cloudmusic/Dj/众神眷恋的大瓶可乐 - 又三郎.mp3",
+   "score": 1.0,
+   "match": "众神眷恋的大瓶可乐 - 又三郎.mp3"
+  },
+  {
+   "t": "老人と海",
+   "a": "ヨルシカ",
+   "path": "/sdcard/Download/netease/cloudmusic/Dj/众神眷恋的大瓶可乐 - 老人と海（老人与海）.mp3",
+   "score": 1.0,
+   "match": "众神眷恋的大瓶可乐 - 老人と海（老人与海）.mp3"
+  },
+  {
+   "t": "だから僕は音楽を辞めた",
+   "a": "ヨルシカ",
+   "path": "/sdcard/Download/netease/cloudmusic/Dj/众神眷恋的大瓶可乐 - だから僕は音楽を辞めた（所以我放弃了音乐）.mp3",
+   "score": 1.0,
+   "match": "众神眷恋的大瓶可乐 - だから僕は音楽を辞めた（所以我放弃了音乐）.mp3"
+  },
+  {
+   "t": "嘘月",
+   "a": "ヨルシカ",
+   "path": "/sdcard/Download/netease/cloudmusic/Dj/一只爱听歌的鸽子呀 - 嘘月.mp3",
+   "score": 1.0,
+   "match": "一只爱听歌的鸽子呀 - 嘘月.mp3"
+  },
+  {
+   "t": "Sigma (Haocore Mix) ~ 105秒の伝説 ~",
+   "a": "Daily天利",
+   "path": "/sdcard/Download/netease/cloudmusic/Dj/-x-fireworks-x- - Sigma (Haocore Mix) ~ 105秒の伝説 ~.mp3",
+   "score": 1.0,
+   "match": "-x-fireworks-x- - Sigma (Haocore Mix) ~ 105秒の伝説 ~.mp3"
+  }
+ ],
+ "need": [
+  {
+   "t": "Comfortably Numb",
+   "a": "Pink Floyd"
+  },
+  {
+   "t": "Bohemian Rhapsody",
+   "a": "Queen"
+  },
+  {
+   "t": "パステルレイン",
+   "a": "三月のパンタシア"
+  },
+  {
+   "t": "ネオン色のまち feat. Mai",
+   "a": "REO"
+  },
+  {
+   "t": "Starless",
+   "a": "King Crimson"
+  },
+  {
+   "t": "Wish You Were Here",
+   "a": "Pink Floyd"
+  },
+  {
+   "t": "感情の摩天楼 ～ Cosmic Mind",
+   "a": "上海アリス幻樂団"
+  },
+  {
+   "t": "Tom's Diner (7\" Version)",
+   "a": "Suzanne Vega"
+  },
+  {
+   "t": "Watch Out Now",
+   "a": "The Beatnuts"
+  },
+  {
+   "t": "ハテ",
+   "a": "rN"
+  },
+  {
+   "t": "andata (Electric Youth Remix)",
+   "a": "坂本龍一"
+  },
+  {
+   "t": "Home Again",
+   "a": "Park Lane"
+  },
+  {
+   "t": "桜华月想",
+   "a": "源屋"
+  },
+  {
+   "t": "MARENOL",
+   "a": "LeaF"
+  }
+ ]
+}
